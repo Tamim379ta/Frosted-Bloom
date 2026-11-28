@@ -19,6 +19,18 @@ export default function Navbar() {
 
   useMotionValueEvent(scrollY, "change", (y) => setScrolled(y > 24));
 
+  function goTo(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
+    e.preventDefault();
+    setOpen(false);
+    const target = document.querySelector(href);
+    if (!target) return;
+    window.setTimeout(() => {
+      const top = target.getBoundingClientRect().top + window.scrollY - 72;
+      window.scrollTo({ top, behavior: "smooth" });
+      history.replaceState(null, "", href);
+    }, 320);
+  }
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
@@ -74,7 +86,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  onClick={() => setOpen(false)}
+                  onClick={(e) => goTo(e, link.href)}
                   className="block border-b border-cocoa/10 py-3.5 font-display text-xl text-cocoa"
                 >
                   {link.label}
@@ -84,7 +96,7 @@ export default function Navbar() {
             <li className="pt-4">
               <a
                 href="#order"
-                onClick={() => setOpen(false)}
+                onClick={(e) => goTo(e, "#order")}
                 className="block rounded-full bg-cocoa py-3.5 text-center font-semibold text-cream"
               >
                 Order a cake
