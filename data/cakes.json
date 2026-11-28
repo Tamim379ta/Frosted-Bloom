@@ -1,0 +1,95 @@
+{
+  "categories": [
+    { "id": "birthday", "name": "Birthday", "blurb": "Bright, playful cakes for candles and wishes." },
+    { "id": "wedding", "name": "Wedding", "blurb": "Tiered centrepieces, piped and finished by hand." },
+    { "id": "anniversary", "name": "Anniversary", "blurb": "Rich, romantic flavours for two or twenty." },
+    { "id": "chocolate", "name": "Chocolate", "blurb": "Dark ganache, cocoa sponge and nothing shy." },
+    { "id": "fruit", "name": "Fresh fruit", "blurb": "Light sponge, fresh cream and seasonal fruit." }
+  ],
+  "cakes": [
+    {
+      "id": "strawberry-rose",
+      "name": "Strawberry Rose",
+      "category": "fruit",
+      "price": 2400,
+      "serves": "8-10",
+      "badge": "Bestseller",
+      "description": "Vanilla sponge layered with strawberry cream and finished with sugar roses.",
+      "look": { "tiers": 2, "sponge": "#F7E3C4", "frosting": "#F8C8D2", "topping": "flowers" }
+    },
+    {
+      "id": "midnight-ganache",
+      "name": "Midnight Ganache",
+      "category": "chocolate",
+      "price": 2800,
+      "serves": "10-12",
+      "description": "Three-hour cocoa sponge soaked in dark chocolate ganache with hand-rolled truffles.",
+      "look": { "tiers": 2, "sponge": "#5A3326", "frosting": "#8A5A45", "drip": "#2E170F", "topping": "chocolate" }
+    },
+    {
+      "id": "velvet-heart",
+      "name": "Velvet Heart",
+      "category": "anniversary",
+      "price": 2600,
+      "serves": "8-10",
+      "badge": "New",
+      "description": "Classic red velvet with tangy cream cheese frosting and fresh berries.",
+      "look": { "tiers": 1, "sponge": "#B5384F", "frosting": "#FFF3E6", "topping": "berries" }
+    },
+    {
+      "id": "lemon-cloud",
+      "name": "Lemon Cloud",
+      "category": "fruit",
+      "price": 2200,
+      "serves": "6-8",
+      "description": "Lemon sponge, whipped mascarpone and a tart curd centre. Light and bright.",
+      "look": { "tiers": 1, "sponge": "#F6E3A1", "frosting": "#FFFBEF", "topping": "lemon" }
+    },
+    {
+      "id": "confetti-party",
+      "name": "Confetti Party",
+      "category": "birthday",
+      "price": 2000,
+      "serves": "10-12",
+      "badge": "Kids' favourite",
+      "description": "Funfetti vanilla layers with pink buttercream and a shower of sprinkles.",
+      "look": { "tiers": 2, "sponge": "#FBE9C8", "frosting": "#F9D3DC", "topping": "sprinkles" }
+    },
+    {
+      "id": "ivory-garden",
+      "name": "Ivory Garden",
+      "category": "wedding",
+      "price": 9500,
+      "serves": "40-50",
+      "description": "Three tiers of vanilla bean sponge with silk buttercream and handmade sugar flowers.",
+      "look": { "tiers": 3, "sponge": "#FBF0E0", "frosting": "#FFF8F0", "drip": "#F2A9BA", "topping": "flowers" }
+    },
+    {
+      "id": "salted-caramel-crown",
+      "name": "Salted Caramel Crown",
+      "category": "anniversary",
+      "price": 2900,
+      "serves": "10-12",
+      "description": "Brown butter sponge, salted caramel drip and a crown of chocolate truffles.",
+      "look": { "tiers": 2, "sponge": "#E8B778", "frosting": "#F3D9B5", "drip": "#B4743A", "topping": "chocolate" }
+    },
+    {
+      "id": "berry-chantilly",
+      "name": "Berry Chantilly",
+      "category": "birthday",
+      "price": 2300,
+      "serves": "8-10",
+      "description": "Soft vanilla chiffon with vanilla chantilly cream and a pile of mixed berries.",
+      "look": { "tiers": 1, "sponge": "#F9E6CF", "frosting": "#FFF4EC", "drip": "#D8788A", "topping": "berries" }
+    },
+    {
+      "id": "pearl-blush",
+      "name": "Pearl & Blush",
+      "category": "wedding",
+      "price": 6800,
+      "serves": "25-30",
+      "description": "Two elegant tiers in blush buttercream, finished with fresh-cut sugar blooms.",
+      "look": { "tiers": 2, "sponge": "#FCE9DF", "frosting": "#F8CBD5", "topping": "flowers" }
+    }
+  ]
+}

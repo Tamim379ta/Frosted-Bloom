@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply bg-cream font-sans text-cocoa antialiased;
+}
+
+::selection {
+  background: #f8cbd5;
+  color: #4b2e24;
+}
+
+:focus-visible {
+  outline: 2px solid #d9667f;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
